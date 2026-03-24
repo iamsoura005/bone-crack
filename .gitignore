@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+.env
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Backend storage artifacts
+backend/storage/uploads/
+backend/storage/logs/
+backend/storage/reports/
+backend/storage/history/history.json
+
+# VS Code
+.vscode/
+.DS_Store

@@ -1,0 +1,16 @@
+fastapi==0.110.2
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+pillow==10.3.0
+numpy>=1.26.0,<2.0.0
+tensorflow==2.16.1
+torch==2.2.1
+torchvision==0.17.1
+timm==0.9.16
+opencv-python-headless==4.9.0.80
+reportlab==4.1.0
+matplotlib==3.8.4
+pymongo==4.6.3
+structlog==24.1.0
+python-dotenv==1.0.1
+scipy==1.12.0
