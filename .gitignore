@@ -19,3 +19,5 @@ backend/storage/history/history.json
 # VS Code
 .vscode/
 .DS_Store
+
+.vercel
